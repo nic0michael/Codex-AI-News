@@ -1,0 +1,7 @@
+admin:
+  user_id: admin
+  password: admin
+refresh_interval_hours: 2
+retention_days: 30
+latest_hours: 24
+top_story_days: 7

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "OpenAI News",
+    "url": "https://openai.com/news/",
+    "feed_url": "https://openai.com/news/rss.xml",
+    "trust_score": 100,
+    "enabled": true
+  },
+  {
+    "name": "Anthropic Newsroom",
+    "url": "https://www.anthropic.com/news",
+    "feed_url": "https://www.anthropic.com/news/rss.xml",
+    "trust_score": 95,
+    "enabled": true
+  },
+  {
+    "name": "Google DeepMind Blog",
+    "url": "https://blog.google/technology/google-deepmind/",
+    "feed_url": "https://blog.google/technology/google-deepmind/rss/",
+    "trust_score": 95,
+    "enabled": true
+  },
+  {
+    "name": "Meta AI News",
+    "url": "https://ai.meta.com/blog/",
+    "feed_url": "https://ai.meta.com/blog/rss/",
+    "trust_score": 90,
+    "enabled": true
+  },
+  {
+    "name": "Microsoft Official Blog",
+    "url": "https://blogs.microsoft.com/",
+    "feed_url": "https://blogs.microsoft.com/feed/",
+    "trust_score": 90,
+    "enabled": true
+  }
+]

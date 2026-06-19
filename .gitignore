@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/*.tmp
+data/meta.json
+data/content/
+app.log
+app.pid
+server.err
+server.out
+data/client-errors.jsonl

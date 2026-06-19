@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TheLatestAiNews</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <div>
+          <p class="eyebrow">AI and LLM briefing</p>
+          <h1>TheLatestAiNews</h1>
+          <p id="briefing" class="briefing">Loading latest briefing...</p>
+        </div>
+        <nav class="header-actions" aria-label="Page actions">
+          <button id="refreshButton" type="button">Refresh</button>
+          <a class="admin-link" href="/admin/login">Admin</a>
+        </nav>
+      </header>
+
+      <section class="status-grid" aria-label="Refresh status">
+        <div>
+          <span class="label">Last refresh</span>
+          <strong id="lastRefresh">Never</strong>
+        </div>
+        <div>
+          <span class="label">Sources</span>
+          <strong id="sourceCount">0</strong>
+        </div>
+        <div>
+          <span class="label">Top stories</span>
+          <strong id="topStoryCount">0</strong>
+        </div>
+        <div>
+          <span class="label">Status</span>
+          <strong id="errorStatus">Ready</strong>
+        </div>
+      </section>
+
+      <section class="section-head">
+        <div>
+          <h2>Top Stories</h2>
+          <p>Prioritized stories from trusted AI sources.</p>
+        </div>
+      </section>
+      <div id="topStories" class="story-list featured"></div>
+
+      <section class="section-head">
+        <div>
+          <h2>All News</h2>
+          <p>Recent AI and LLM items with links to source articles.</p>
+        </div>
+      </section>
+      <div id="allStories" class="story-list"></div>
+    </main>
+
+    <script src="/error-logger.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
